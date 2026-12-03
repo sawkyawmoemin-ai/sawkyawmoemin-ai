@@ -8,9 +8,11 @@
 
 - - **AI Project:** **Royal Lion Throne** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
 
-- - **AI Project:** **Royal Lion Throne** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
+- - **Diploma in AI** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
 
-- - **AI Project:** **Royal Lion Throne** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
+- - **Professional Diploma in AI** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
+
+- - **My Projects** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
 
 - 👨‍💻 All of my projects are available at **[https://www.linkedin.com/in/saw-kyaw-moe-min/](https://www.linkedin.com/in/saw-kyaw-moe-min/)**
 
