@@ -16,7 +16,6 @@
 
 ##
 ### Can also enter link at left pattern.
-##
 
 - My Professional Page - **[https://www.linkedin.com/in/saw-kyaw-moe-min/](https://www.linkedin.com/in/saw-kyaw-moe-min/)**
 
