@@ -2,7 +2,7 @@
 
 ## AI developer | Accounting and Financial Analysis
 
-- 🔭 I'm currently working on **AI project**
+- - **Current Project:** **Royal Lion Throne AI** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization, and an admin dashboard.
 
 - 🌱 I'm currently learning **Machine Learning & Deep Learning**
 
