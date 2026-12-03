@@ -24,9 +24,9 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/sawkyawmoemin-ai" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="sawkyawmoemin-ai" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/saw-kyaw-moe-min/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/saw-kyaw-moe-min/" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/saw_kyaw_moe_min?igsh=MWVzeHNzYjBwMXA4Yw==" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/saw_kyaw_moe_min?igsh=MWVzeHNzYjBwMXA4Yw==" height="30" width="40" /></a>
-<a href="https://twitter.com/https://x.com/SawKyawMoeMin?t=IMq6uuyqsar1jqjFRA-w9Q&s=09" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://x.com/SawKyawMoeMin?t=IMq6uuyqsar1jqjFRA-w9Q&s=09" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/saw-kyaw-moe-min/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/saw-kyaw-moe-min/" height="30" width="40" /></a>
+<a href="https://www.instagram.com/saw_kyaw_moe_min?igsh=MWVzeHNzYjBwMXA4Yw==" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/saw_kyaw_moe_min?igsh=MWVzeHNzYjBwMXA4Yw==" height="30" width="40" /></a>
+<a href="https://x.com/SawKyawMoeMin?t=IMq6uuyqsar1jqjFRA-w9Q&s=09" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://x.com/SawKyawMoeMin?t=IMq6uuyqsar1jqjFRA-w9Q&s=09" height="30" width="40" /></a>
 </p>
 
 ###
