@@ -6,22 +6,17 @@
 ### \\|/ &ensp; Diploma in AI (SSBM) &ensp; \\|/ &ensp; Postgraduate Diploma in AI (CDAC) &ensp; \\|/
 ##
 
-- - **AI Project:** **Royal Lion Throne** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
+- **AI Project:** **Royal Lion Throne** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
 
-- - **Diploma in AI** — Machine Learning.
+- **Diploma in AI** — Machine Learning.
 
-- - **Professional Diploma in AI** — Machine Learning & Deep Learning as shown in **REPOSITORIES**.
+- **Professional Diploma in AI** — Machine Learning & Deep Learning as shown in **REPOSITORIES**.
 
-- - **My Projects** — Trying to be an AI Engineer. ❤️
+- **My Projects** — Trying to be an AI Engineer. ❤️
 
 ##
-### Can also enter link at left pattern.
-
-- My Professional Page - **[https://www.linkedin.com/in/saw-kyaw-moe-min/](https://www.linkedin.com/in/saw-kyaw-moe-min/)**
-
-- My Website - **[https://sites.google.com/view/sawkyawmoemin](https://sites.google.com/view/sawkyawmoemin)**
-
-- My Resume - **[https://sites.google.com/view/resume-sawkyawmoemin/home](https://sites.google.com/view/resume-sawkyawmoemin/home)**
+### Resume
+- **[https://sites.google.com/view/resume-sawkyawmoemin/home](https://sites.google.com/view/resume-sawkyawmoemin/home)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
