@@ -2,19 +2,13 @@
 
 ## AI developer | Accounting and Financial Analysis
 
-- - **Current Project:** **Royal Lion Throne AI** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization, and an admin dashboard.
+### BA.(Economics) | LCCI 3(UK) | Diploma in AI(SSBM) | Postgraduate Diploma in AI(CDAC)
 
-- 🌱 I'm currently learning **Machine Learning & Deep Learning**
+- - **AI Project:** **Royal Lion Throne** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
 
-- 👯 I'm looking to collaborate on **open source projects**
+- - **AI Project:** **Royal Lion Throne** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
 
-- 🤝 I'm looking for help with **AI**
-
-- 💬 Ask me about **Python AI**
-
-- 📫 How to reach me **sawkyawmoemin@gmail.com**
-
-- ⚡ Fun fact **I think very active.**
+- - **AI Project:** **Royal Lion Throne** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
 
 - 👨‍💻 All of my projects are available at **[https://www.linkedin.com/in/saw-kyaw-moe-min/](https://www.linkedin.com/in/saw-kyaw-moe-min/)**
 
