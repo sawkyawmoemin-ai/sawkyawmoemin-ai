@@ -4,7 +4,7 @@
 
 ### BA.(Economics) | LCCI 3(UK) | Diploma in AI(SSBM) | Postgraduate Diploma in AI(CDAC)
 
-### A
+### BA.(Economics) | LCCI 3(UK) | Diploma in AI(SSBM) | Postgraduate Diploma in AI(CDAC)
 
 ###
 
