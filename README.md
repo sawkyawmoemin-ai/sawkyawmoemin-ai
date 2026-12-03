@@ -10,9 +10,12 @@
 
 - - **Diploma in AI** — Machine Learning.
 
-- - **Professional Diploma in AI** — Machine Learning & Deep Learning as shown in **REPOSITOROIES**.
+- - **Professional Diploma in AI** — Machine Learning & Deep Learning as shown in **REPOSITORIES**.
 
 - - **My Projects** — Trying to be an AI Engineer. ❤️
+
+### Can also enter link at left pattern.
+##
 
 - My Professional Page - **[https://www.linkedin.com/in/saw-kyaw-moe-min/](https://www.linkedin.com/in/saw-kyaw-moe-min/)**
 
