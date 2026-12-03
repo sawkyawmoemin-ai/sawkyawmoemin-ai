@@ -1,9 +1,9 @@
-# ```diff + Saw Kyaw Moe Min 
+# '''diff + Saw Kyaw Moe Min '''
 
-## ```diff + AI developer | Accounting and Financial Analysis
+## '''diff + AI developer | Accounting and Financial Analysis'''
 
-### ```diff + \\|/ &ensp; Bachelor of Arts in (Economics) &ensp; \\|/ &ensp; LCCI 3 (UK) &ensp; \\|/
-### ```diff + \\|/ &ensp; Diploma in AI (SSBM) &ensp; \\|/ &ensp; Postgraduate Diploma in AI (CDAC) &ensp; \\|/
+### '''diff + \\|/ &ensp; Bachelor of Arts in (Economics) &ensp; \\|/ &ensp; LCCI 3 (UK) &ensp; \\|/'''
+### '''diff + \\|/ &ensp; Diploma in AI (SSBM) &ensp; \\|/ &ensp; Postgraduate Diploma in AI (CDAC) &ensp; \\|/'''
 ##
 
 - **AI Project:** **Royal Lion Throne** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
