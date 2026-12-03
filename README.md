@@ -1,6 +1,6 @@
 # Saw Kyaw Moe Min
 
-### AI developer | Accounting and Financial Analysis
+## AI developer | Accounting and Financial Analysis
 
 - 🔭 I'm currently working on **AI project**
 
