@@ -38,4 +38,20 @@
 ###
 ##
 
+### 📊 GitHub Stats:
+[![GitHub Streak](https://streak-stats.demolab.com?user=sawkyawmoemin-ai&theme=tokyonight&hide_border=false)](https://git.io/streak-stats)
 
+###
+##
+
+### 🏆 GitHub Trophies
+[![trophy](https://github-profile-trophy.vercel.app/?username=sawkyawmoemin-ai&theme=radical&no-frame=true&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+
+###
+##
+
+### ✍️ Random Dev Quote
+![Quote](https://github-readme-quotes-bay.vercel.app/quote?theme=radical&animation=grow_out_in&layout=default)
+
+###
+##
