@@ -1,12 +1,6 @@
-# Hi 👋, I'm Saw Kyaw Moe Min
+# Saw Kyaw Moe Min
 
-### A passionate Jupyter notebook developer
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sawkyawmoemin-ai&label=Profile views&color=0e75b6&style=flat" alt="sawkyawmoemin-ai" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sawkyawmoemin-ai" alt="sawkyawmoemin-ai" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/https://x.com/SawKyawMoeMin?t=IMq6uuyqsar1jqjFRA-w9Q&s=09" target="blank"><img src="https://img.shields.io/twitter/follow/https://x.com/SawKyawMoeMin?t=IMq6uuyqsar1jqjFRA-w9Q&s=09?logo=twitter&style=for-the-badge" alt="https://x.com/SawKyawMoeMin?t=IMq6uuyqsar1jqjFRA-w9Q&s=09" /></a> </p>
+### AI developer | Accounting and Financial Analysis
 
 - 🔭 I'm currently working on **AI project**
 
