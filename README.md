@@ -8,17 +8,17 @@
 
 - - **AI Project:** **Royal Lion Throne** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
 
-- - **Diploma in AI** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
+- - **Diploma in AI** — Machine Learning.
 
-- - **Professional Diploma in AI** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
+- - **Professional Diploma in AI** — Machine Learning & Deep Learning as shown in **REPOSITOROIES**.
 
-- - **My Projects** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
+- - **My Projects** — Trying to be an AI Engineer. ❤️
 
-- 👨‍💻 All of my projects are available at **[https://www.linkedin.com/in/saw-kyaw-moe-min/](https://www.linkedin.com/in/saw-kyaw-moe-min/)**
+- My Professional Page - **[https://www.linkedin.com/in/saw-kyaw-moe-min/](https://www.linkedin.com/in/saw-kyaw-moe-min/)**
 
-- 📝 I regularly write articles on **[https://sites.google.com/view/sawkyawmoemin](https://sites.google.com/view/sawkyawmoemin)**
+- My Website - **[https://sites.google.com/view/sawkyawmoemin](https://sites.google.com/view/sawkyawmoemin)**
 
-- 📄 Know about my experiences **[https://sites.google.com/view/resume-sawkyawmoemin/home](https://sites.google.com/view/resume-sawkyawmoemin/home)**
+- My Resume - **[https://sites.google.com/view/resume-sawkyawmoemin/home](https://sites.google.com/view/resume-sawkyawmoemin/home)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
