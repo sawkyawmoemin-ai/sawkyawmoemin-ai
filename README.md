@@ -6,7 +6,7 @@
 
 ### BA.(Economics) | LCCI 3(UK) | Diploma in AI(SSBM) | Postgraduate Diploma in AI(CDAC)
 
-###
+##
 
 - - **AI Project:** **Royal Lion Throne** — an interactive cultural heritage system integrating computer vision (YOLO), a RAG-powered chatbot, Web 3D/AR visualization and an admin dashboard.
 
