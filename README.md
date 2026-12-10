@@ -37,7 +37,7 @@
 
 ##
 ### Royal Lion Throne ChatBot
-- **[https://sites.google.com/view/keycompany/home](https://sites.google.com/view/keycompany/home)**https://sites.google.com/view/keycompany/home
+- **[https://sites.google.com/view/keycompany/home](https://sites.google.com/view/keycompany/home)**
 
 ###
 ##
